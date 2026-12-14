@@ -1,0 +1,35 @@
+STUDY-TIME STATISTICS — ACTUAL PROGRAM OUTPUT
+======================================================
+Study hours: [1.0, 1.5, 2.0, 2.5, 3.0, 3.5, 4.0, 5.0]
+Quiz marks:  [42.0, 48.0, 55.0, 62.0, 68.0, 74.0, 81.0, 88.0]
+
+Study-hour descriptive statistics:
+  Count: 8
+  Mean: 2.812500
+  Median: 2.750000
+  Population variance (ddof=0): 1.558594
+  Sample variance (ddof=1): 1.781250
+  Population standard deviation: 1.248437
+
+Dot product [1, 2, 3] · [4, 5, 6]: 32.000000
+Sample covariance (hours, marks): 21.303571
+Pearson correlation (hours, marks): 0.994997
+
+Outlier experiment (replace 5.0 hours with 25.0 hours):
+  Original mean: 2.812500; outlier mean: 5.312500
+  Original median: 2.750000; outlier median: 2.750000
+  Original population variance: 1.558594
+  Outlier population variance: 56.246094
+
+Constant-vector correlation: None (undefined because standard deviation is zero)
+
+Gradient descent (standardized feature and target; MSE; 200 iterations):
+  learning_rate=0.01: initial_loss=1.00000000, final_loss=0.01028679, decreased=True, slope=0.977847, intercept=0.000000
+  learning_rate=0.1: initial_loss=1.00000000, final_loss=0.00998054, decreased=True, slope=0.994997, intercept=-0.000000
+  learning_rate=0.5: initial_loss=1.00000000, final_loss=0.00998054, decreased=True, slope=0.994997, intercept=0.000000
+
+Interpretation:
+- The paired synthetic data show a positive association, but correlation does not establish causation.
+- Replacing 5.0 with 25.0 increases the mean and population variance; the median changes less.
+- A constant vector has zero standard deviation, so Pearson correlation is undefined.
+- The learning-rate comparison is made from identical zero starting parameters on standardized data.
